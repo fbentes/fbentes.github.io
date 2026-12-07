@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fábio Bentes — Portfolio</title>
+<link rel="alternate" hreflang="pt-BR" href="https://fbentes.github.io/">
+<link rel="alternate" hreflang="en-US" href="https://fbentes.github.io/us/">
+<meta name="description" content="Portfolio of Fábio Anderson Corrêa Bentes, software developer: Java and Spring Boot backend, mobile apps in Flutter and native Android, with AI-assisted development (Claude Code), SDD, and ADRs. Projects: Zurvo, Servoi, and ZapDeck.">
+<meta property="og:title" content="Fábio Bentes — Portfolio">
+<meta property="og:description" content="Java and Spring Boot backend, apps in Flutter and native Android, with Claude Code, SDD, and ADRs. Projects: Zurvo, Servoi, and ZapDeck.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fbentes.github.io/us/">
+<meta name="theme-color" content="#0a2a6e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2a6e'/%3E%3Ctext x='32' y='43' font-size='32' font-weight='700' text-anchor='middle' fill='white' font-family='Segoe UI,Arial'%3EFB%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f6f8fc; --surface:#ffffff; --ink:#0f1b3d; --ink-soft:#4a5878; --line:#d9e0ef;
+    --accent:#1f4fd8; --accent-ink:#ffffff; --chip:#e8eefb; --chip-ink:#1b3a8a; --shadow:0 8px 28px rgba(15,27,61,.08);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0b1226; --surface:#121b36; --ink:#e8edfb; --ink-soft:#a5b2d3; --line:#25315a;
+      --accent:#6c93ff; --accent-ink:#0b1226; --chip:#1a2750; --chip-ink:#bcd0ff; --shadow:0 8px 28px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0b1226; --surface:#121b36; --ink:#e8edfb; --ink-soft:#a5b2d3; --line:#25315a;
+    --accent:#6c93ff; --accent-ink:#0b1226; --chip:#1a2750; --chip-ink:#bcd0ff; --shadow:0 8px 28px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header.top{padding:56px 0 40px}
+  .eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+  h1{font-size:clamp(22px,3.6vw,38px);line-height:1.15;margin:10px 0 14px;white-space:nowrap}
+  @media (max-width:640px){h1{white-space:normal;font-size:26px}}
+  .lead{font-size:clamp(17px,2.4vw,20px);color:var(--ink-soft);max-width:none;margin:0 0 22px}
+  .about p{margin:0 0 10px;text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+  .about{margin:0 0 22px}
+  table.exp{border-collapse:collapse;margin:0 0 24px;font-size:15px;min-width:min(100%,380px)}
+  table.exp th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);padding:6px 28px 6px 0;border-bottom:1px solid var(--line)}
+  table.exp td{padding:6px 28px 6px 0;border-bottom:1px dashed var(--line);color:var(--ink)}
+  table.exp td:first-child{font-weight:600}
+  table.exp .det{font-weight:400;color:var(--ink-soft)}
+  table.exp td:last-child,table.exp th:last-child{white-space:nowrap}
+  .nome{font-size:clamp(20px,3.2vw,28px);font-weight:700;color:var(--ink);margin:0 0 10px}
+  .lead.ia{font-size:15px;color:var(--ink)}
+  .lead.ia strong{font-weight:700}
+  .edu{font-size:15px;color:var(--ink);margin:0 0 22px}
+  .edu .det{color:var(--ink-soft)}
+  .edu .curso{font-weight:600;color:var(--accent)}
+
+  .wa-link{text-decoration:none;white-space:nowrap}
+  .wa-link .wa{vertical-align:-3px}
+  .contact{font-size:clamp(15px,2vw,17px);color:var(--ink-soft);margin:0 0 22px}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .btn:hover{filter:brightness(1.05)}
+  h2{font-size:24px;margin:0 0 6px}
+  .sub{color:var(--ink-soft);margin:0 0 24px}
+  section{padding:28px 0}
+  .card{display:grid;grid-template-columns:1fr 220px;gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:var(--shadow);margin-bottom:22px}
+  .card h3{margin:0 0 4px;font-size:22px}
+  .inpi{display:inline-flex;align-items:center;gap:8px;margin:2px 0 12px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-size:13px;color:var(--ink)}
+  .inpi b{color:var(--accent)}
+  .inpi::before{content:"✓";display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:11px;font-weight:700}
+  .notice{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;margin:0 0 22px;font-size:15px}
+  .cert{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+  .cert a.thumb{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+  .cert img{display:block;width:100%;height:auto}
+  .cert h3{margin:0 0 4px;font-size:21px}
+  .cert p{margin:6px 0;color:var(--ink-soft)}
+  .facts{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:12px 0 14px;font-size:14px}
+  .facts dt{color:var(--ink-soft)}
+  .facts dd{margin:0;color:var(--ink);overflow-wrap:anywhere}
+  .facts code{font-size:12.5px}
+  .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:4px 36px;margin:6px 0 24px;padding:0;list-style:none}
+  .stack li{display:grid;grid-template-columns:128px 1fr;gap:10px;align-items:baseline;font-size:15px;padding:6px 0;border-bottom:1px dashed var(--line)}
+  .stack b{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
+  .stack span{color:var(--ink)}
+  details.tech{margin:4px 0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+  details.tech summary{cursor:pointer;padding:9px 14px;font-weight:600;font-size:14px;color:var(--accent);list-style:none}
+  details.tech summary::-webkit-details-marker{display:none}
+  details.tech summary::before{content:"+";display:inline-block;width:18px;font-weight:700}
+  details.tech[open] summary::before{content:"–"}
+  details.tech ul{margin:0;padding:2px 18px 14px 34px;color:var(--ink-soft);font-size:14.5px}
+  details.tech li{margin:5px 0}
+  .tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--chip);color:var(--chip-ink);margin-bottom:10px}
+  .card p{margin:8px 0}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 16px;padding:0;list-style:none}
+  .chips li{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--chip-ink)}
+  .shot{align-self:start;justify-self:center}
+  .shot img{display:block;width:100%;max-width:220px;height:auto;border-radius:14px;border:1px solid var(--line)}
+  .shot small{display:block;text-align:center;color:var(--ink-soft);font-size:12px;margin-top:6px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .box{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+  .box h3{margin:0 0 8px;font-size:16px}
+  .box p{margin:0;color:var(--ink-soft);font-size:15px}
+  footer{padding:36px 0 56px;color:var(--ink-soft);font-size:14px;border-top:1px solid var(--line);margin-top:20px}
+  .stats{font-size:12px;opacity:.85}
+  .stats[hidden]{display:none}
+  @media (max-width:760px){
+    .stack li{grid-template-columns:1fr;gap:2px}
+    .cert{grid-template-columns:1fr;padding:18px}
+    .card{grid-template-columns:1fr;padding:20px}
+    .shot{order:-1}
+    header.top{padding:36px 0 24px}
+  }
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="eyebrow">Portfolio</div>
+    <h1>Senior Backend Developer, Java and Oracle PL/SQL</h1>
+    <p class="nome">Fábio Anderson Corrêa Bentes</p>
+    <p class="contact">Brazilian, <a class="wa-link" href="https://wa.me/5522992223377" rel="noopener" aria-label="WhatsApp"><svg class="wa" viewBox="0 0 24 24" width="18" height="18" role="img" aria-label="WhatsApp" fill="#25D366"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88zM20.52 3.45A11.8 11.8 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.67 1.44h.01c6.54 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.45z"/></svg> +55 22 99222-3377</a>, <a href="mailto:fbentes@hotmail.com">fbentes@hotmail.com</a>, <em>100% remote only</em>.</p>
+    <p class="edu"><a href="../declaracao-matricula-pos-ia-ml.pdf" target="_blank" rel="noopener" data-goatcounter-click="clique-pos-utfpr" data-goatcounter-title="Pós UTFPR">Postgraduate Specialization in <strong>Artificial Intelligence</strong> and <strong>Machine Learning</strong> at UTFPR <span class="det">(<strong>Federal University of Technology – Paraná</strong>)</span></a> <span class="curso">· in progress</span></p>
+    <table class="exp" aria-label="Business experience">
+      <thead><tr><th scope="col">Business Experience</th><th scope="col">Period</th></tr></thead>
+      <tbody>
+        <tr><td>Financial Systems <span class="det">(Pix, receivables, Accounts Payable/Receivable, etc.)</span></td><td>2021 – present</td></tr>
+        <tr><td>Life Insurance Systems <span class="det">(policies, contracts, claims, etc.)</span></td><td>2019 – 2021</td></tr>
+        <tr><td>Oil and Gas Systems <span class="det">(<a href="https://www.aveva.com/en/products/aveva-pi-system/" target="_blank" rel="noopener" data-goatcounter-click="clique-osisoft" data-goatcounter-title="OSIsoft PI">OSIsoft PI</a>, wells, turbomachinery, sensors, etc.)</span></td><td>2001 – 2019</td></tr>
+        <tr><td>Academic Systems <span class="det">(curriculum, enrollment, classes, etc.)</span></td><td>1996 – 2001</td></tr>
+      </tbody>
+    </table>
+    <table class="exp" aria-label="Technical experience">
+      <thead><tr><th scope="col">Technical Experience</th><th scope="col">Period</th></tr></thead>
+      <tbody>
+        <tr><td>Java <span class="det">(Swing, JSP, Spring, JSF, Grails, JPA, Hibernate, JUnit, etc.)</span></td><td>2009 – present</td></tr>
+        <tr><td>Oracle PL/SQL <span class="det">(BULK COLLECT, UTL_HTTP, DBMS_SCHEDULER, XML, JSON, etc.)</span></td><td>2001 – present</td></tr>
+        <tr><td>C# .NET <span class="det">(Windows Forms, Web Forms, Web Services, etc.)</span></td><td>2003 – 2016</td></tr>
+        <tr><td>Delphi</td><td>1998 – 2004</td></tr>
+        <tr><td>Clipper</td><td>1996 – 1999</td></tr>
+      </tbody>
+    </table>
+    <p class="lead about ia"><span style="display:block;text-align:justify;text-justify:inter-word;hyphens:auto">I build software with the help of artificial intelligence (<strong>Claude Code</strong>), within a disciplined process: <strong>SDD</strong> (the spec is written before the code), <strong>ADRs</strong> (architecture decision records), skills, agents, automated tests, and continuous integration.</span></p>
+    <div class="links">
+      <a class="btn primary" href="#projects">Personal Projects</a>
+      <a class="btn" href="#certification">Oracle Certification</a>
+      <a class="btn" href="resume-fabio-bentes.pdf" target="_blank" rel="noopener" data-goatcounter-click="clique-curriculo" data-goatcounter-title="Resume PDF (EN)">Resume (PDF)</a>
+      <a class="btn" href="https://github.com/fbentes" rel="noopener" data-goatcounter-click="clique-repo-perfil" data-goatcounter-title="GitHub (perfil)">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/fabio-bentes/?locale=en_US" rel="noopener">LinkedIn</a>
+      <a class="btn" href="../" hreflang="pt-BR" lang="pt-BR">Português</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="certification" aria-labelledby="t-cert">
+    <h2 id="t-cert">Certification</h2>
+    <p class="sub">Oracle-recognized credential in the language at the core of my backend work.</p>
+    <div class="cert">
+      <a class="thumb" href="../img/ocp-java-se-6.jpg" target="_blank" rel="noopener" data-goatcounter-click="clique-ocp" data-goatcounter-title="Certificado OCP" aria-label="Open a larger view of the Oracle Certified Professional, Java SE 6 Programmer certificate">
+        <img src="../img/ocp-java-se-6-miniatura.jpg" alt="Oracle Certified Professional, Java SE 6 Programmer certificate issued to Fabio Anderson Correa Bentes" width="720" height="518" loading="lazy">
+      </a>
+      <div>
+        <span class="tag">Oracle Certified Professional</span>
+        <h3>Java SE 6 Programmer</h3>
+        <dl class="facts">
+          <dt>Holder</dt><dd>Fabio Anderson Correa Bentes</dd>
+          <dt>Issuer</dt><dd>Oracle</dd>
+          <dt>Issued on</dt><dd>September 30, 2010</dd>
+          <dt>Badge ID</dt><dd><code>3a4b0aa7-215a-48c2-b11e-40853c7fcc56</code></dd>
+        </dl>
+        <p>This certification has been retired by Oracle; the holder keeps the certificate and the digital badge. Authenticity can be verified on Credly, Oracle’s official badge platform, or on Oracle CertView.</p>
+        <div class="row">
+          <a class="btn primary" href="https://www.credly.com/badges/3a4b0aa7-215a-48c2-b11e-40853c7fcc56" target="_blank" rel="noopener" data-goatcounter-click="clique-ocp" data-goatcounter-title="Certificado OCP (Credly)">Verify on Credly →</a>
+          <a class="btn" href="../img/ocp-java-se-6.jpg" target="_blank" rel="noopener" data-goatcounter-click="clique-ocp" data-goatcounter-title="Certificado OCP (abrir)">Open certificate</a>
+          <a class="btn" href="https://certview.oracle.com" target="_blank" rel="noopener">Oracle CertView</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="t-proj">
+    <h2 id="t-proj">Personal projects</h2>
+    <p class="sub">Three personal projects, from prototype to delivery. The source code of Zurvo and Servoi is private; I show the engineering here and can walk through the code in a demo.</p>
+    <p class="notice"><span><strong>Protected intellectual property.</strong> All three projects are registered as software with INPI, the Brazilian National Institute of Industrial Property (Law No. 9,609/1998). Each project shows its case number, which can be looked up at <a href="https://busca.inpi.gov.br/pePI/" rel="noopener">busca.inpi.gov.br</a>.</span></p>
+
+    <ul class="stack" aria-label="Technologies">
+      <li><b>Backend</b><span>Java 25 · Spring Boot · Spring Security · REST/OpenAPI · WebSocket</span></li>
+      <li><b>Data</b><span>PostgreSQL · PostGIS · Redis · Flyway</span></li>
+      <li><b>Security</b><span>JWT · OAuth (Google) · Argon2id · BCrypt · SHA-256/HMAC · Privacy and LGPD (Brazil’s data protection law)</span></li>
+      <li><b>Resilience</b><span>Graceful degradation · Verified backups · Prometheus</span></li>
+      <li><b>Infra and delivery</b><span>Docker · GitHub Actions</span></li>
+      <li><b>Mobile and web</b><span>Flutter · Kotlin · Jetpack Compose · Svelte</span></li>
+      <li><b>Quality</b><span>JUnit · Testcontainers · SDD · ADR · Claude Code</span></li>
+    </ul>
+
+    <article class="card">
+      <div>
+        <span class="tag">In development · private code</span>
+        <h3>Zurvo</h3>
+        <div class="inpi"><b>Registered with INPI</b> · Case No. 512026009066-0</div>
+        <p>Dating app that shows on a map where the crowds are nearby, with real-time chat and “pokes,” for Android, iOS, and Web.</p>
+        <p>Built end to end: API, database, Flutter app, and web app, with a single OpenAPI contract shared by the clients, secure authentication, and direct-to-storage photo uploads.</p>
+        <ul class="chips" aria-label="Technologies used in Zurvo">
+          <li>Java 25</li><li>Spring Boot 4.1</li><li>PostgreSQL</li><li>WebSocket</li><li>Flutter</li><li>Svelte 5</li><li>OpenAPI</li>
+        </ul>
+        <details class="tech"><summary>Technical details</summary>
+          <ul>
+            <li>Java 25 and Spring Boot 4.1 API, with a single OpenAPI contract for the Flutter app and the Svelte web app.</li>
+            <li>Real time over authenticated WebSocket/STOMP; the connection is closed when the token expires.</li>
+            <li>Sign-in with Google (ID token validated via JWKS, RS256) or email and password (BCrypt); short-lived JWTs; opaque refresh token stored only as a SHA-256 hash; reset codes with HMAC-SHA-256 and an attempt limit.</li>
+            <li>Photos via signed URLs, uploaded directly to Cloudflare R2, with a job that deletes orphaned files.</li>
+            <li>Payments via PIX, Brazil’s instant payment system (OpenPix), with webhooks; new features behind <em>feature flags</em> that are off by default.</li>
+            <li>Privacy: the exact location is never exposed, the anonymous map is aggregated by grid cell inside the SQL query itself, and account deletion anonymizes the data.</li>
+            <li>Photo moderation with automatic hiding; SDD, ADRs, 260+ tests; Docker Compose and a cloud staging environment.</li>
+          </ul>
+        </details>
+        <a class="btn" href="https://github.com/fbentes/zurvo-portfolio" rel="noopener" data-goatcounter-click="clique-repo-zurvo" data-goatcounter-title="Repo Zurvo">See architecture and decisions →</a>
+      </div>
+      <figure class="shot"><img src="../img/zurvo.png" alt="Zurvo map screen, with activity hotspots and a list of people nearby" width="280" height="589" loading="lazy"><small>Prototype with fictitious data</small></figure>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="tag">In development · private code</span>
+        <h3>Servoi</h3>
+        <div class="inpi"><b>Registered with INPI</b> · Case No. 512026009069-5</div>
+        <p>App for finding on-site service providers near you (house cleaner, electrician, mechanic, etc.) on a map, for Android, iOS, and Web.</p>
+        <p>The core system already covers geographic search, registration, login, orders, reviews, and chat, with integrity and privacy rules enforced in the database itself, tests against a real database, and restore-verified backups.</p>
+        <ul class="chips" aria-label="Technologies used in Servoi">
+          <li>Java 25</li><li>Spring Boot 4.1</li><li>PostgreSQL + PostGIS</li><li>Redis</li><li>Flutter</li><li>Testcontainers</li><li>Docker</li>
+        </ul>
+        <details class="tech"><summary>Technical details</summary>
+          <ul>
+            <li>Java 25 and Spring Boot 4.1 API; Flutter app.</li>
+            <li><strong>PostGIS 3.5:</strong> radius search over a <code>geography(Point, 4326)</code> column with a GiST index.</li>
+            <li>Integrity and privacy rules in the database itself (constraints, triggers, roles, and views); the API does not own the tables.</li>
+            <li><strong>Redis:</strong> “available now” status with automatic expiration, plus per-IP rate limiting.</li>
+            <li>Argon2id password hashing, JWT with rotating refresh tokens and revocation if a rotated token is reused, Google sign-in, and signed upload URLs (SigV4).</li>
+            <li><strong>Resilience:</strong> graceful shutdown, per-query timeouts, a bounded pool, and graceful degradation (search keeps working without Redis); jobs that reconcile orphaned files; backups every 6 hours, verified by restore.</li>
+            <li><strong>Observability:</strong> Micrometer and Prometheus, with readiness and liveness health checks.</li>
+            <li>Privacy: address hidden for in-home services, WhatsApp number never exposed, account deletion and anonymization.</li>
+            <li>Testcontainers, concurrency tests, and a search performance test; Docker Compose with an unprivileged API container.</li>
+          </ul>
+        </details>
+        <a class="btn" href="https://github.com/fbentes/servoi-portfolio" rel="noopener" data-goatcounter-click="clique-repo-servoi" data-goatcounter-title="Repo Servoi">See architecture and decisions →</a>
+      </div>
+      <figure class="shot"><img src="../img/servoi.png" alt="Servoi search screen, with providers on the map colored by rating" width="280" height="605" loading="lazy"><small>Real app with fictitious data</small></figure>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="tag">Open source · Android</span>
+        <h3>ZapDeck</h3>
+        <div class="inpi"><b>Registered with INPI</b> · Case No. 512026008981-6</div>
+        <p>Android app that turns paper business cards into digital contacts: the user snaps a photo of the card, and the app reads the data on its own, sends a WhatsApp message, saves the contact to the phone, and shares it via QR code or NFC.</p>
+        <p>Works offline and with no sign-up, with its own image processing and optional AI for hard cases.</p>
+        <ul class="chips" aria-label="Technologies used in ZapDeck">
+          <li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>Google ML Kit</li><li>Gemini (optional)</li><li>NFC and QR code</li>
+        </ul>
+        <details class="tech"><summary>Technical details</summary>
+          <ul>
+            <li>Kotlin, Jetpack Compose (Material 3), MVVM, and Room, working offline.</li>
+            <li>Custom image pipeline: card cropping, background and shadow removal, and auto-rotation.</li>
+            <li>On-device OCR with Google ML Kit; optional Gemini (Retrofit); sharing via QR code (vCard) and NFC.</li>
+            <li>API key kept out of the code, data stored only on the device, and tests with Robolectric and Roborazzi.</li>
+          </ul>
+        </details>
+        <a class="btn" href="https://github.com/fbentes/zap-deck-app" rel="noopener" data-goatcounter-click="clique-repo-zapdeck" data-goatcounter-title="Repo Zap Deck">View code on GitHub →</a>
+      </div>
+      <figure class="shot"><img src="../img/zapdeck.png" alt="ZapDeck home screen, with business cards and camera and gallery buttons" width="280" height="623" loading="lazy"><small>Screenshot generated by the app’s tests</small></figure>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Fábio Anderson Corrêa Bentes. All rights reserved. The texts, images, and diagrams on this site and in the portfolio repositories may not be copied or reproduced without permission.</p>
+    <p>Names and profiles shown in the screenshots are fictitious.</p>
+    <p class="stats" id="stats" hidden>Visits: <span data-c="/us/">–</span> · Clicks: resume <span data-c="clique-curriculo">–</span> · OCP certificate <span data-c="clique-ocp">–</span> · UTFPR postgrad <span data-c="clique-pos-utfpr">–</span> · OSIsoft PI <span data-c="clique-osisoft">–</span> · repositories <span data-c="repos">–</span></p>
+  </div>
+</footer>
+<script data-goatcounter="https://fbentes.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var base="https://fbentes.goatcounter.com/counter/";
+  var repos=["clique-repo-perfil","clique-repo-zurvo","clique-repo-servoi","clique-repo-zapdeck"];
+  function get(p){
+    return fetch(base+encodeURIComponent(p)+".json").then(function(r){
+      return r.ok?r.json():{count:"0"};
+    }).then(function(j){return parseInt(String(j.count).replace(/\D/g,""),10)||0;}).catch(function(){return null;});
+  }
+  function fmt(n){return n.toLocaleString("en-US");}
+  var box=document.getElementById("stats");
+  if(!box||!window.fetch)return;
+  var spans={};
+  [].forEach.call(box.querySelectorAll("[data-c]"),function(s){spans[s.getAttribute("data-c")]=s;});
+  var shown=false;
+  function put(k,v){if(v===null||!spans[k])return;spans[k].textContent=fmt(v);if(!shown){box.hidden=false;shown=true;}}
+  ["/us/","clique-curriculo","clique-ocp","clique-pos-utfpr","clique-osisoft"].forEach(function(k){get(k).then(function(v){put(k,v);});});
+  Promise.all(repos.map(get)).then(function(vs){
+    if(vs.every(function(v){return v===null;}))return;
+    put("repos",vs.reduce(function(a,b){return a+(b||0);},0));
+  });
+})();
+</script>
+</body>
+</html>
