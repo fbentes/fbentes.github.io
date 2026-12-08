@@ -45,7 +45,8 @@
   table.exp td{padding:6px 28px 6px 0;border-bottom:1px dashed var(--line);color:var(--ink)}
   table.exp td:first-child{font-weight:600}
   table.exp .det{font-weight:400;color:var(--ink-soft)}
-  table.exp td:last-child,table.exp th:last-child{white-space:nowrap}
+  table.exp td:nth-child(n+2),table.exp th:last-child{white-space:nowrap}
+  @media (max-width:640px){table.exp th,table.exp td{padding-right:12px}table.exp th:last-child,table.exp td:nth-child(n+2){white-space:normal}table.exp th{letter-spacing:0;font-size:11px}table.exp{font-size:14px}}
   .nome{font-size:clamp(20px,3.2vw,28px);font-weight:700;color:var(--ink);margin:0 0 10px}
   .lead.ia{font-size:15px;color:var(--ink)}
   .lead.ia strong{font-weight:700}
@@ -132,13 +133,13 @@
       </tbody>
     </table>
     <table class="exp" aria-label="Experiência técnica">
-      <thead><tr><th scope="col">Experiência Profissional Técnica</th><th scope="col">Período de atuação</th></tr></thead>
+      <thead><tr><th scope="col">Experiência Profissional Técnica</th><th scope="col">Período de atuação</th><th scope="col">Anos de Experiência</th></tr></thead>
       <tbody>
-        <tr><td>Java <span class="det">(Swing, JSP, Spring, JSF, Grails, JPA, Hibernate, JUnit, etc.)</span></td><td>2009 – dias atuais</td></tr>
-        <tr><td>PL/SQL Oracle <span class="det">(BULK COLLECT, UTL_HTTP, DBMS_SCHEDULER, XML, JSON, etc.)</span></td><td>2001 – dias atuais</td></tr>
-        <tr><td>C# .NET <span class="det">(Windows Forms, Web Forms, Web Services, etc.)</span></td><td>2003 – 2016</td></tr>
-        <tr><td>Delphi</td><td>1998 – 2004</td></tr>
-        <tr><td>Clipper</td><td>1996 – 1999</td></tr>
+        <tr><td>Java <span class="det">(Swing, JSP, Spring, JSF, Grails, JPA, Hibernate, JUnit, etc.)</span></td><td>2009 – dias atuais</td><td><strong data-since="2009">17</strong></td></tr>
+        <tr><td>PL/SQL Oracle <span class="det">(BULK COLLECT, UTL_HTTP, DBMS_SCHEDULER, XML, JSON, etc.)</span></td><td>2001 – dias atuais</td><td><strong data-since="2001">25</strong></td></tr>
+        <tr><td>C# .NET <span class="det">(Windows Forms, Web Forms, Web Services, etc.)</span></td><td>2003 – 2016</td><td><strong>13</strong></td></tr>
+        <tr><td>Delphi</td><td>1998 – 2004</td><td><strong>6</strong></td></tr>
+        <tr><td>Clipper</td><td>1996 – 1999</td><td><strong>3</strong></td></tr>
       </tbody>
     </table>
     <p class="lead about ia"><span style="display:block;text-align:justify;text-justify:inter-word;hyphens:auto">Desenvolvo com apoio de inteligência artificial (<strong>Claude Code</strong>), dentro de um processo disciplinado: <strong>SDD</strong> (especificação escrita antes do código), <strong>ADRs</strong> (decisões de arquitetura registradas), skills, agentes, testes automatizados e integração contínua.</span></p>
@@ -281,6 +282,7 @@
     <p class="stats" id="stats" hidden>Visitas: <span data-c="/">–</span> · Cliques: currículo <span data-c="clique-curriculo">–</span> · certificado OCP <span data-c="clique-ocp">–</span> · Pós UTFPR <span data-c="clique-pos-utfpr">–</span> · OSIsoft PI <span data-c="clique-osisoft">–</span> · repositórios <span data-c="repos">–</span></p>
   </div>
 </footer>
+<script>[].forEach.call(document.querySelectorAll("[data-since]"),function(e){e.textContent=new Date().getFullYear()-e.getAttribute("data-since");});</script>
 <script data-goatcounter="https://fbentes.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 (function(){

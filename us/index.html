@@ -45,7 +45,8 @@
   table.exp td{padding:6px 28px 6px 0;border-bottom:1px dashed var(--line);color:var(--ink)}
   table.exp td:first-child{font-weight:600}
   table.exp .det{font-weight:400;color:var(--ink-soft)}
-  table.exp td:last-child,table.exp th:last-child{white-space:nowrap}
+  table.exp td:nth-child(n+2),table.exp th:last-child{white-space:nowrap}
+  @media (max-width:640px){table.exp th,table.exp td{padding-right:12px}table.exp th:last-child,table.exp td:nth-child(n+2){white-space:normal}table.exp th{letter-spacing:0;font-size:11px}table.exp{font-size:14px}}
   .nome{font-size:clamp(20px,3.2vw,28px);font-weight:700;color:var(--ink);margin:0 0 10px}
   .lead.ia{font-size:15px;color:var(--ink)}
   .lead.ia strong{font-weight:700}
@@ -132,13 +133,13 @@
       </tbody>
     </table>
     <table class="exp" aria-label="Technical experience">
-      <thead><tr><th scope="col">Technical Experience</th><th scope="col">Period</th></tr></thead>
+      <thead><tr><th scope="col">Technical Experience</th><th scope="col">Period</th><th scope="col">Years of Experience</th></tr></thead>
       <tbody>
-        <tr><td>Java <span class="det">(Swing, JSP, Spring, JSF, Grails, JPA, Hibernate, JUnit, etc.)</span></td><td>2009 – present</td></tr>
-        <tr><td>Oracle PL/SQL <span class="det">(BULK COLLECT, UTL_HTTP, DBMS_SCHEDULER, XML, JSON, etc.)</span></td><td>2001 – present</td></tr>
-        <tr><td>C# .NET <span class="det">(Windows Forms, Web Forms, Web Services, etc.)</span></td><td>2003 – 2016</td></tr>
-        <tr><td>Delphi</td><td>1998 – 2004</td></tr>
-        <tr><td>Clipper</td><td>1996 – 1999</td></tr>
+        <tr><td>Java <span class="det">(Swing, JSP, Spring, JSF, Grails, JPA, Hibernate, JUnit, etc.)</span></td><td>2009 – present</td><td><strong data-since="2009">17</strong></td></tr>
+        <tr><td>Oracle PL/SQL <span class="det">(BULK COLLECT, UTL_HTTP, DBMS_SCHEDULER, XML, JSON, etc.)</span></td><td>2001 – present</td><td><strong data-since="2001">25</strong></td></tr>
+        <tr><td>C# .NET <span class="det">(Windows Forms, Web Forms, Web Services, etc.)</span></td><td>2003 – 2016</td><td><strong>13</strong></td></tr>
+        <tr><td>Delphi</td><td>1998 – 2004</td><td><strong>6</strong></td></tr>
+        <tr><td>Clipper</td><td>1996 – 1999</td><td><strong>3</strong></td></tr>
       </tbody>
     </table>
     <p class="lead about ia"><span style="display:block;text-align:justify;text-justify:inter-word;hyphens:auto">I build software with the help of artificial intelligence (<strong>Claude Code</strong>), within a disciplined process: <strong>SDD</strong> (the spec is written before the code), <strong>ADRs</strong> (architecture decision records), skills, agents, automated tests, and continuous integration.</span></p>
@@ -281,6 +282,7 @@
     <p class="stats" id="stats" hidden>Visits: <span data-c="/us/">–</span> · Clicks: resume <span data-c="clique-curriculo">–</span> · OCP certificate <span data-c="clique-ocp">–</span> · UTFPR postgrad <span data-c="clique-pos-utfpr">–</span> · OSIsoft PI <span data-c="clique-osisoft">–</span> · repositories <span data-c="repos">–</span></p>
   </div>
 </footer>
+<script>[].forEach.call(document.querySelectorAll("[data-since]"),function(e){e.textContent=new Date().getFullYear()-e.getAttribute("data-since");});</script>
 <script data-goatcounter="https://fbentes.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 (function(){
